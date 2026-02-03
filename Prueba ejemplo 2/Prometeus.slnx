@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/FRK-shared-mspx/" />
+  <Folder Name="/FRK-shared-mspx/FRK-shared-mspx/" />
+  <Folder Name="/FRK-shared-mspx/FRK-shared-mspx/src/">
+    <Project Path="FRK-shared-mspx/FRK-shared-mspx/src/Shared.Mspx/Shared.Mspx.csproj" />
+  </Folder>
+  <Folder Name="/FRK-transfer-mspx-prometeus-managment/" />
+  <Folder Name="/FRK-transfer-mspx-prometeus-managment/src/">
+    <Project Path="FRK-transfer-mspx-prometeus-managment/src/Transfer.Mspx.Prometeus.Managment/Transfer.Mspx.Prometeus.Managment.csproj" />
+  </Folder>
+</Solution>
